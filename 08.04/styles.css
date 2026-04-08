@@ -1,0 +1,88 @@
+body {
+    background-color: aqua;
+    display: flex;
+    flex-direction: column;
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 30%;
+    background-color: azure;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.blok {
+    background-color: antiquewhite;
+    width: 15%;
+    height: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.blokw {
+    background-color: rgb(172, 103, 12);
+    width: 50%;
+    height: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.batonysikers {
+
+    width: 15%;
+    height: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+
+}
+
+.maxwidth {
+    background-color: rgb(172, 103, 12);
+    width: 100%;
+    height: 45%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.batonysikerspion {
+
+    width: 15%;
+    height: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row;
+
+}
+
+.maxheight {
+    background-color: rgb(172, 103, 12);
+    width: 45%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.batonysikers2 {
+
+    width: 30%;
+    height: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+
+}
